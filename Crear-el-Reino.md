@@ -1,1 +1,11 @@
-hola
+Supongo que estas decidido a crear nuestro Reino, quiero que sepas desde ahora que sere tu consejero real, tu obviamente seras el Rey! Larga vida al Rey!
+
+Para crear un Reino solido necesitamos muchos recursos, para conseguir RP's (puntos de recursos) esos puntos de recursos nos daran mucho poder, podremos conquistar tierras libres y ocupadas, conseguir mejoras para nuestro Nexus(es el corazon de nuestro Reino) el cual debemos proteger con torretas, outposts, powercells, warpads, campeones, etc.
+
+Tu tranquilo, te explicare todo eso..
+
+Nosotros tenemos comandos para administrar nuestro reino, todos esos comandos los podemos ver usando
+
+`/k
+/k help`
+
