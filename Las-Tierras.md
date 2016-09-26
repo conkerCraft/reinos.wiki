@@ -20,5 +20,5 @@ Coloca el Nexus dentro de nuestro claim, usa:
 
 Luego dale click a cualquier bloque donde desees que tengamos nuestro Nexus. Para abrirlo solo bastara con darle click al Faro.
 
-[Los recuros](https://github.com/conkerCraft/reinos/wiki/Los-Recursos)
+**[Los recursos](https://github.com/conkerCraft/reinos/wiki/Los-Recursos)**
 
