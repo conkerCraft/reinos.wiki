@@ -5,7 +5,7 @@
 * [Las Tierras](https://github.com/conkerCraft/reinos/wiki/Las-Tierras)
 
 **El Reino**
-* Los Recursos
+* [Los Recursos](https://github.com/conkerCraft/reinos/wiki/Los-Recursos)
 * Defensas
 * Invasiones
 * La Economia
