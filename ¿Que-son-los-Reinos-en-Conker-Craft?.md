@@ -1,4 +1,4 @@
-**El Consejero y el Rey**
+## El Consejero y el Rey
 
 En pocas palabras un Reino es una sociedad conformada por varios miembros cumpliendo roles y tareas para crecer juntos, en este punto supongo que aun no pensaste como llamar a nuestro nuevo Reino.
 
