@@ -14,4 +14,4 @@ Comienza creando el nuevo Reino, usa:
 
 Aqui comienza nuestra historia!
 
-Las tierras
+**[Las tierras](https://github.com/conkerCraft/reinos/wiki/Las-Tierras)**
