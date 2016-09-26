@@ -4,10 +4,14 @@ Para crear un Reino solido necesitamos muchos recursos, para conseguir RP's (pun
 
 Tu tranquilo, te explicare todo eso..
 
-Nosotros tenemos comandos para administrar nuestro reino, todos esos comandos los podemos ver usando
+Tenemos comandos para administrar nuestro Reino, todos esos comandos los podremos ver usando:
 
-`
-* /k
-* /k help
-`
+`/k help`
 
+Comienza creando el nuevo Reino, usa:
+
+`/k create NombreDeNuestroReino`
+
+Aqui comienza nuestra historia!
+
+Las tierras
