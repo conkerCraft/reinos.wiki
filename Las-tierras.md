@@ -1,0 +1,1 @@
+El mundo esta dividido en areas de 16x16 cuadros horizontalmente, es lo que conocemos como Claims(Chunks), cuando claimeamos tierras estamos adueñandonos de 16x16 cuadros los cuales seran protegidos por nuestro Reino y solo nosotros podremos construir o destruir alli.
