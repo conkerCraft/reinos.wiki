@@ -6,6 +6,8 @@ Tu tranquilo, te explicare todo eso..
 
 Nosotros tenemos comandos para administrar nuestro reino, todos esos comandos los podemos ver usando
 
-`/k
-/k help`
+`
+* /k
+* /k help
+`
 
