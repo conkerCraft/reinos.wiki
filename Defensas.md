@@ -1,0 +1,13 @@
+A medida que vamos consiguiendo recursos y cambiándolos por RP podemos ir actualizando nuestro reino en el nexus, y podemos empezar armando nuestras defensas. 
+
+Tenemos diferentes modos de defender nuestro reino, uno de estos son las torretas
+
+![](https://proxy.spigotmc.org/6b754760d1a9f5bbc1a560f23797c883669da727?url=http%3A%2F%2Fi.imgur.com%2FfiP0EYb.jpg)
+
+Podemos comprar distintos tipos de torretas, cada una tiene un rango, ataque y daño distinto, y si las colocamos de forma estratégica lograremos reforzar altamente nuestro reino.
+
+Las torretas se colocan encima de una valla.
+
+![](https://proxy.spigotmc.org/b3b67075c17eb98542dc67395b701d4b81d02a2a?url=http%3A%2F%2Fi.imgur.com%2FdvLeDtq.gif)
+
+Asegúrate de mirar cada torreta y de colocarla en los sitios mas estratégicos!
