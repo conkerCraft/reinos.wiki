@@ -12,6 +12,7 @@ Ya que tenemos nuestra primera tierra entonces podremos construir y vivir alli. 
 
 ## El corazon de nuestro Reino
 
+![](https://proxy.spigotmc.org/4b8cda1b5e6d3b61bfc785fc13911e522aa7bd42?url=http%3A%2F%2Fi.imgur.com%2FQ3L4GIx.gif)
 Todo Reino tiene un corazon que late y da vida, la vida de nuestro Reino es el **Nexus** alli es donde cambiaremos los items por RP's y ademas compraremos las estructuras para la defensa y creciemiento de nuestro Reino.
 
 Coloca el Nexus dentro de nuestro claim, usa:
