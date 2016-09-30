@@ -14,3 +14,6 @@ Asegúrate de mirar cada torreta y de colocarla en los sitios mas estratégicos!
 
 Las minas también pueden ser de ayuda, cuando un enemigo pise una de ellas volara en mil pedazos, y lo mejor, no dañara nuestra tierra!
 
+El ultimo modo de defensa de nuestro reino es el campeon, es el guardian de nuestras tierras, dara su vida si es posible por nuestro reino! Es un mob muy potente, pero tenemos que darle mejoras de armas y habilidades para que nunca puedan ganarle! En el nexus podemos darle armas, efectos y habilidades que lo hacen mas inteligente e invencible.
+
+![](https://proxy.spigotmc.org/b64d61fd09837f3e4ba2c0c39f9bd5aa849f8b6a?url=http%3A%2F%2Fi.imgur.com%2FWf0INqH.gif)
