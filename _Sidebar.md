@@ -8,6 +8,7 @@
 * [Los Recursos](https://github.com/conkerCraft/reinos/wiki/Los-Recursos)
 * [Defensas](https://github.com/conkerCraft/reinos/wiki/Defensas)
 * [Invasiones](https://github.com/conkerCraft/reinos/wiki/Invasiones)
+* [Estructuras y Actualizaciones Especiales](https://github.com/conkerCraft/reinos/wiki/Estructuras-y-actualizaciones-especiales)
 * La Economia
 * Expansion
 * Mejoras
