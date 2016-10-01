@@ -16,7 +16,7 @@
 * Mejoras
 
 **Modo de juego**
-* Hardcore
+* [Hardcore](https://github.com/conkerCraft/reinos/wiki/Hardcore)
 
 **Habilidades**
 * mcMMO
