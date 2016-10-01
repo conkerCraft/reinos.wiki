@@ -15,6 +15,9 @@
 * Expansion
 * Mejoras
 
+**Modo de juego**
+* Hardcore
+
 **Habilidades**
 * mcMMO
 * Recoleccion
