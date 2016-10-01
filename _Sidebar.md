@@ -10,6 +10,7 @@
 * [Invasiones](https://github.com/conkerCraft/reinos/wiki/Invasiones)
 * [Estructuras y Actualizaciones Especiales](https://github.com/conkerCraft/reinos/wiki/Estructuras-y-actualizaciones-especiales)
 * [Gestiones](https://github.com/conkerCraft/reinos/wiki/Gestiones)
+* [Aliados y Enemigos](https://github.com/conkerCraft/reinos/wiki/Aliados-y-Enemigos)
 * La Economia
 * Expansion
 * Mejoras
