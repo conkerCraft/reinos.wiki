@@ -1,0 +1,3 @@
+Este servidor esta hecho para ser totalmente interesante, dificil y adictivo. Morir? Es lo ultimo que quisieras que te pasara, cuenta con un sistema de vidas, si te quedas sin vidas tendrás que tomarte un descanso para poder volver a jugar, asi que tienes que ser muy cuidadoso de todos los peligros!
+
+Ademas hay un solo comando de teletransportancion `/k home`, con el que podrás volver a la home de tu reino, asi que tendras que familiarizarte con las coordenadas y probablemente tengas que mudarte constantemente para tener ventajas en algunos biomas, las coordenadas del spawn serán fijas así que si quieres vender algo en el mercado o tradear con los aldeanos tendrás que tener cuidado con alguna emboscada!
