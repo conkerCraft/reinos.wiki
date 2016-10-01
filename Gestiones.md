@@ -1,4 +1,4 @@
-Como en todo reino, existe una jerarquía, en esta caso tu eres el rey, tienes todo el poder en el reino, un formato de chat que lo demuestra:
+Como en todo reino, existe una jerarquía, en esta caso tu eres el rey, tienes que tomar las grandes decisiones para llevar a tu reino a la victoria!
 ![](https://proxy.spigotmc.org/e33817885139bdc429d04e6cdb7dfb6f36477c7b?url=http%3A%2F%2Fi.imgur.com%2FSq1sJ7J.jpg)
 Luego estan los gobernadores, tus manos derecha, asegurate de escogerlos con sabiduria!
 ![](https://proxy.spigotmc.org/24edb5e4c129d31a70785256e9f7b586275fc0ff?url=http%3A%2F%2Fi.imgur.com%2FdeZlvgN.jpg)
